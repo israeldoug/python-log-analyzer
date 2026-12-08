@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Log report</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#1c1c1c}
+h1{font-size:26px} .sub{color:#555} .card{border:1px solid #ddd;border-radius:10px;padding:16px;margin:14px 0;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat{background:#f7f7f5;border:1px solid #e4e4e0;border-radius:8px;padding:10px;text-align:center}
+.stat b{display:block;font-size:22px}
+table{width:100%;border-collapse:collapse;font-size:14px} th,td{border-bottom:1px solid #eee;padding:6px 8px;text-align:left;vertical-align:top}
+.muted{color:#666;font-size:13px} code{background:#f1f1ee;padding:1px 5px;border-radius:4px}
+a.btn{display:inline-block;background:#1c1c1c;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}
+button{background:#1c1c1c;color:#fff;border:0;padding:9px 16px;border-radius:8px;cursor:pointer}
+input[type=file]{margin:8px 0}</style></head><body>
+<nav><a href="/">Log analyzer</a> — IT support, local only</nav>
+
+<h1>Log report</h1>
+<p class="sub">Source: <code>sample_logs/app.log</code> — 260 lines, 260 parsed, 0 unparsed</p>
+<div class="card"><div class="grid">
+<div class="stat"><b>37</b>ERROR</div>
+<div class="stat"><b>8</b>CRITICAL</div>
+<div class="stat"><b>28</b>WARNING</div>
+<div class="stat"><b>187</b>INFO</div>
+<div class="stat"><b>0</b>DEBUG</div>
+</div>
+<p style="margin-top:12px"><a class="btn" href="/report.txt">Download TXT report</a> <a class="btn" href="/report.csv">Download CSV</a></p>
+</div>
+<div class="card"><h2>Hourly chart</h2><svg width="720" height="220" viewBox="0 0 720 220" role="img" aria-label="Hourly error chart"><line x1="28" y1="188" x2="692" y2="188" stroke="#333" stroke-width="1"/><rect x="31" y="67" width="215" height="121" fill="#4c98d7"><title>2026-12-08 09:00 INFO: 67</title></rect><rect x="31" y="58" width="215" height="9" fill="#eda24e"><title>2026-12-08 09:00 WARNING: 5</title></rect><rect x="31" y="26" width="215" height="32" fill="#d94f4f"><title>2026-12-08 09:00 ERROR: 18</title></rect><text x="139" y="206" font-size="9" text-anchor="middle" fill="#444">09:00</text><rect x="252" y="80" width="215" height="108" fill="#4c98d7"><title>2026-12-08 10:00 INFO: 60</title></rect><rect x="252" y="62" width="215" height="18" fill="#eda24e"><title>2026-12-08 10:00 WARNING: 10</title></rect><rect x="252" y="26" width="215" height="36" fill="#d94f4f"><title>2026-12-08 10:00 ERROR: 20</title></rect><text x="360" y="206" font-size="9" text-anchor="middle" fill="#444">10:00</text><rect x="474" y="80" width="215" height="108" fill="#4c98d7"><title>2026-12-08 11:00 INFO: 60</title></rect><rect x="474" y="57" width="215" height="23" fill="#eda24e"><title>2026-12-08 11:00 WARNING: 13</title></rect><rect x="474" y="44" width="215" height="13" fill="#d94f4f"><title>2026-12-08 11:00 ERROR: 7</title></rect><text x="581" y="206" font-size="9" text-anchor="middle" fill="#444">11:00</text></svg><p class="muted">Blue=INFO, amber=WARNING, red=ERROR, grey=DEBUG. Bars are per hour bucket.</p></div>
+<div class="card"><h2>Top errors</h2><table><thead><tr><th>#</th><th>Service</th><th>Count</th><th>Pattern</th></tr></thead><tbody><tr><td>1</td><td>db</td><td>12</td><td>DB connection timeout on shard #</td></tr><tr><td>2</td><td>smtp</td><td>9</td><td>SMTP relay failed #</td></tr><tr><td>3</td><td>db</td><td>6</td><td>Deadlock detected txn #</td></tr><tr><td>4</td><td>auth</td><td>5</td><td>Token expired for session #</td></tr><tr><td>5</td><td>orders</td><td>5</td><td>Order sync failed for order #</td></tr><tr><td>6</td><td>payments</td><td>5</td><td>Payment gateway timeout (attempt #)</td></tr><tr><td>7</td><td>auth</td><td>3</td><td>Failed login for user #</td></tr></tbody></table></div>
+<div class="card"><h2>By service</h2><table><tbody><tr><td>db</td><td>50</td></tr><tr><td>smtp</td><td>48</td></tr><tr><td>web</td><td>45</td></tr><tr><td>auth</td><td>44</td></tr><tr><td>payments</td><td>41</td></tr><tr><td>orders</td><td>32</td></tr></tbody></table></div>
+<div class="card"><h2>Recent errors</h2>
+<form method="get" action="/searcherr"><label>Filter: <input name="q" value=""> <button>Search</button></label></form>
+<table><thead><tr><th>Line</th><th>Time</th><th>Service</th><th>Message</th></tr></thead><tbody><tr><td>L146</td><td>2026-12-08 10:24:42</td><td>db</td><td>DB connection timeout on shard 4</td></tr><tr><td>L147</td><td>2026-12-08 10:02:08</td><td>db</td><td>DB connection timeout on shard 3</td></tr><tr><td>L149</td><td>2026-12-08 10:46:09</td><td>db</td><td>DB connection timeout on shard 1</td></tr><tr><td>L150</td><td>2026-12-08 10:54:21</td><td>smtp</td><td>SMTP relay failed 9864</td></tr><tr><td>L155</td><td>2026-12-08 10:11:05</td><td>smtp</td><td>SMTP relay failed 4804</td></tr><tr><td>L156</td><td>2026-12-08 10:42:00</td><td>db</td><td>Deadlock detected txn 5901</td></tr><tr><td>L157</td><td>2026-12-08 10:44:16</td><td>smtp</td><td>SMTP relay failed 4886</td></tr><tr><td>L158</td><td>2026-12-08 10:44:18</td><td>db</td><td>DB connection timeout on shard 4</td></tr><tr><td>L159</td><td>2026-12-08 10:17:00</td><td>smtp</td><td>SMTP relay failed 6772</td></tr><tr><td>L163</td><td>2026-12-08 10:12:08</td><td>db</td><td>DB connection timeout on shard 3</td></tr><tr><td>L171</td><td>2026-12-08 10:42:47</td><td>auth</td><td>Failed login for user 7866</td></tr><tr><td>L174</td><td>2026-12-08 10:25:17</td><td>db</td><td>DB connection timeout on shard 4</td></tr><tr><td>L176</td><td>2026-12-08 10:50:21</td><td>db</td><td>DB connection timeout on shard 2</td></tr><tr><td>L191</td><td>2026-12-08 11:23:09</td><td>payments</td><td>Payment gateway timeout (attempt 1)</td></tr><tr><td>L192</td><td>2026-12-08 11:35:03</td><td>smtp</td><td>SMTP relay failed 7929</td></tr><tr><td>L205</td><td>2026-12-08 11:02:14</td><td>db</td><td>DB connection timeout on shard 1</td></tr><tr><td>L206</td><td>2026-12-08 11:00:13</td><td>db</td><td>Deadlock detected txn 9149</td></tr><tr><td>L222</td><td>2026-12-08 11:29:37</td><td>payments</td><td>Payment gateway timeout (attempt 3)</td></tr><tr><td>L232</td><td>2026-12-08 11:23:19</td><td>db</td><td>DB connection timeout on shard 4</td></tr><tr><td>L242</td><td>2026-12-08 11:53:27</td><td>orders</td><td>Order sync failed for order 16980</td></tr></tbody></table></div>
+<p><a href="/">← Analyse another log</a></p>
+
+</body></html>

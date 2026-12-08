@@ -1,0 +1,48 @@
+Log report — sample_logs/app.log
+============================================================
+Total lines: 260  Parsed: 260  Unparsed: 0
+Levels: ERROR=37 CRITICAL=8 WARNING=28 INFO=187 DEBUG=0
+
+Top errors (normalised pattern):
+  1. [db] x12 — DB connection timeout on shard #
+  2. [smtp] x9 — SMTP relay failed #
+  3. [db] x6 — Deadlock detected txn #
+  4. [auth] x5 — Token expired for session #
+  5. [orders] x5 — Order sync failed for order #
+  6. [payments] x5 — Payment gateway timeout (attempt #)
+  7. [auth] x3 — Failed login for user #
+
+Timeline (hourly):
+  2026-12-08 09:00: ERROR=18 WARNING=5 INFO=67 DEBUG=0
+  2026-12-08 10:00: ERROR=20 WARNING=10 INFO=60 DEBUG=0
+  2026-12-08 11:00: ERROR=7 WARNING=13 INFO=60 DEBUG=0
+
+By service:
+  db: 50
+  smtp: 48
+  web: 45
+  auth: 44
+  payments: 41
+  orders: 32
+
+Recent errors (last 20):
+  L146 2026-12-08 10:24:42 [db] CRITICAL — DB connection timeout on shard 4
+  L147 2026-12-08 10:02:08 [db] CRITICAL — DB connection timeout on shard 3
+  L149 2026-12-08 10:46:09 [db] ERROR — DB connection timeout on shard 1
+  L150 2026-12-08 10:54:21 [smtp] ERROR — SMTP relay failed 9864
+  L155 2026-12-08 10:11:05 [smtp] ERROR — SMTP relay failed 4804
+  L156 2026-12-08 10:42:00 [db] ERROR — Deadlock detected txn 5901
+  L157 2026-12-08 10:44:16 [smtp] ERROR — SMTP relay failed 4886
+  L158 2026-12-08 10:44:18 [db] CRITICAL — DB connection timeout on shard 4
+  L159 2026-12-08 10:17:00 [smtp] ERROR — SMTP relay failed 6772
+  L163 2026-12-08 10:12:08 [db] ERROR — DB connection timeout on shard 3
+  L171 2026-12-08 10:42:47 [auth] ERROR — Failed login for user 7866
+  L174 2026-12-08 10:25:17 [db] CRITICAL — DB connection timeout on shard 4
+  L176 2026-12-08 10:50:21 [db] CRITICAL — DB connection timeout on shard 2
+  L191 2026-12-08 11:23:09 [payments] ERROR — Payment gateway timeout (attempt 1)
+  L192 2026-12-08 11:35:03 [smtp] ERROR — SMTP relay failed 7929
+  L205 2026-12-08 11:02:14 [db] CRITICAL — DB connection timeout on shard 1
+  L206 2026-12-08 11:00:13 [db] ERROR — Deadlock detected txn 9149
+  L222 2026-12-08 11:29:37 [payments] ERROR — Payment gateway timeout (attempt 3)
+  L232 2026-12-08 11:23:19 [db] ERROR — DB connection timeout on shard 4
+  L242 2026-12-08 11:53:27 [orders] ERROR — Order sync failed for order 16980

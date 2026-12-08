@@ -1,0 +1,260 @@
+2026-12-08 09:40:07 WARNING [auth] Slow query took 350 ms
+2026-12-08 09:43:47 INFO [db] GET /health 200 OK
+2026-12-08 09:01:05 INFO [payments] Cache hit
+2026-12-08 09:45:41 INFO [smtp] Payment captured
+2026-12-08 09:37:17 WARNING [auth] Deprecated header received
+2026-12-08 09:09:13 INFO [orders] POST /login 200 OK
+2026-12-08 09:22:54 INFO [orders] Payment captured
+2026-12-08 09:34:07 INFO [web] Backup started
+2026-12-08 09:36:12 INFO [smtp] User session refreshed
+2026-12-08 09:05:54 ERROR [smtp] SMTP relay failed 3664
+2026-12-08 09:44:59 INFO [smtp] Cache hit
+2026-12-08 09:10:29 INFO [web] Backup started
+2026-12-08 09:53:49 INFO [auth] Backup started
+2026-12-08 09:25:17 INFO [auth] Cache hit
+2026-12-08 09:41:31 ERROR [db] Deadlock detected txn 9830
+2026-12-08 09:57:37 INFO [web] Payment captured
+2026-12-08 09:05:48 ERROR [auth] Token expired for session 724834
+2026-12-08 09:33:16 ERROR [smtp] SMTP relay failed 5371
+2026-12-08 09:27:10 INFO [web] GET /products 200 OK
+2026-12-08 09:32:58 ERROR [orders] Order sync failed for order 80697
+2026-12-08 09:31:01 ERROR [db] DB connection timeout on shard 2
+2026-12-08 09:48:34 INFO [payments] GET /products 200 OK
+2026-12-08 09:16:33 INFO [db] Cache hit
+2026-12-08 09:45:19 CRITICAL [db] DB connection timeout on shard 3
+2026-12-08 09:28:57 INFO [db] Cache hit
+2026-12-08 09:04:21 INFO [auth] Cache hit
+2026-12-08 09:00:04 INFO [smtp] POST /login 200 OK
+2026-12-08 09:57:02 INFO [orders] User session refreshed
+2026-12-08 09:42:31 INFO [payments] Cache hit
+2026-12-08 09:50:30 INFO [web] Order created id 2588
+2026-12-08 09:22:27 INFO [web] POST /login 200 OK
+2026-12-08 09:03:25 INFO [smtp] Cache hit
+2026-12-08 09:12:12 INFO [db] GET /products 200 OK
+2026-12-08 09:17:29 ERROR [auth] Failed login for user 2235
+2026-12-08 09:05:59 INFO [payments] Payment captured
+2026-12-08 09:13:55 ERROR [auth] Token expired for session 543555
+2026-12-08 09:09:12 INFO [orders] GET /health 200 OK
+2026-12-08 09:47:20 INFO [auth] GET /products 200 OK
+2026-12-08 09:03:32 ERROR [auth] Failed login for user 2122
+2026-12-08 09:39:05 INFO [web] Backup started
+2026-12-08 09:59:16 INFO [payments] Cache hit
+2026-12-08 09:16:25 INFO [payments] Payment captured
+2026-12-08 09:20:59 INFO [auth] POST /login 200 OK
+2026-12-08 09:34:13 INFO [db] POST /login 200 OK
+2026-12-08 09:56:15 INFO [orders] User session refreshed
+2026-12-08 09:39:51 INFO [smtp] POST /login 200 OK
+2026-12-08 09:56:08 INFO [orders] GET /products 200 OK
+2026-12-08 09:17:18 INFO [db] Cache hit
+2026-12-08 09:43:40 INFO [orders] GET /health 200 OK
+2026-12-08 09:05:40 WARNING [web] Deprecated header received
+2026-12-08 09:10:47 INFO [web] GET /health 200 OK
+2026-12-08 09:07:04 ERROR [orders] Order sync failed for order 26704
+2026-12-08 09:57:59 ERROR [payments] Payment gateway timeout (attempt 3)
+2026-12-08 09:59:59 ERROR [payments] Payment gateway timeout (attempt 1)
+2026-12-08 09:50:44 INFO [auth] Payment captured
+2026-12-08 09:14:12 INFO [web] Cache hit
+2026-12-08 09:01:42 INFO [payments] POST /login 200 OK
+2026-12-08 09:49:17 INFO [orders] Backup started
+2026-12-08 09:01:07 INFO [orders] GET /health 200 OK
+2026-12-08 09:06:38 INFO [web] Order created id 6139
+2026-12-08 09:38:32 INFO [auth] User session refreshed
+2026-12-08 09:02:45 INFO [web] Cache hit
+2026-12-08 09:23:27 ERROR [db] Deadlock detected txn 6067
+2026-12-08 09:20:25 INFO [smtp] Cache hit
+2026-12-08 09:26:42 INFO [web] User session refreshed
+2026-12-08 09:25:35 INFO [auth] Order created id 4443
+2026-12-08 09:50:37 INFO [db] Payment captured
+2026-12-08 09:28:43 INFO [payments] POST /login 200 OK
+2026-12-08 09:18:32 INFO [smtp] POST /login 200 OK
+2026-12-08 09:52:48 INFO [payments] Cache hit
+2026-12-08 09:09:01 INFO [auth] POST /login 200 OK
+2026-12-08 09:29:26 INFO [smtp] Payment captured
+2026-12-08 09:25:15 INFO [payments] POST /login 200 OK
+2026-12-08 09:49:27 INFO [payments] Payment captured
+2026-12-08 09:03:35 ERROR [auth] Token expired for session 891937
+2026-12-08 09:39:52 ERROR [smtp] SMTP relay failed 8373
+2026-12-08 09:49:49 INFO [db] User session refreshed
+2026-12-08 09:28:04 INFO [smtp] Backup started
+2026-12-08 09:20:57 INFO [db] Cache hit
+2026-12-08 09:24:44 WARNING [payments] GC pause 94 ms
+2026-12-08 09:29:26 INFO [auth] Order created id 7883
+2026-12-08 09:57:49 ERROR [db] Deadlock detected txn 7389
+2026-12-08 09:34:47 INFO [smtp] Payment captured
+2026-12-08 09:14:17 INFO [web] Backup started
+2026-12-08 09:42:43 WARNING [web] Slow query took 578 ms
+2026-12-08 09:58:25 INFO [db] POST /login 200 OK
+2026-12-08 09:41:27 ERROR [orders] Order sync failed for order 37742
+2026-12-08 09:48:56 INFO [web] User session refreshed
+2026-12-08 09:53:05 INFO [web] GET /health 200 OK
+2026-12-08 09:22:14 INFO [smtp] GET /health 200 OK
+2026-12-08 10:15:12 INFO [auth] GET /products 200 OK
+2026-12-08 10:30:42 INFO [auth] Payment captured
+2026-12-08 10:44:16 INFO [orders] GET /products 200 OK
+2026-12-08 10:19:06 INFO [db] Order created id 6111
+2026-12-08 10:25:45 INFO [payments] POST /login 200 OK
+2026-12-08 10:44:49 ERROR [orders] Order sync failed for order 96706
+2026-12-08 10:00:54 WARNING [web] Disk usage at 81 percent
+2026-12-08 10:45:09 INFO [web] User session refreshed
+2026-12-08 10:39:51 WARNING [db] Deprecated header received
+2026-12-08 10:54:15 INFO [auth] Cache hit
+2026-12-08 10:48:29 INFO [db] Backup started
+2026-12-08 10:01:31 INFO [orders] Backup started
+2026-12-08 10:51:16 INFO [orders] GET /health 200 OK
+2026-12-08 10:33:12 INFO [auth] Payment captured
+2026-12-08 10:35:48 WARNING [payments] Slow query took 761 ms
+2026-12-08 10:05:18 INFO [payments] User session refreshed
+2026-12-08 10:42:37 INFO [orders] Backup started
+2026-12-08 10:27:47 INFO [db] User session refreshed
+2026-12-08 10:19:16 INFO [payments] Backup started
+2026-12-08 10:07:47 ERROR [smtp] SMTP relay failed 5530
+2026-12-08 10:06:53 INFO [payments] GET /products 200 OK
+2026-12-08 10:19:00 INFO [smtp] GET /health 200 OK
+2026-12-08 10:03:35 WARNING [orders] Slow query took 229 ms
+2026-12-08 10:36:18 INFO [web] GET /products 200 OK
+2026-12-08 10:03:16 INFO [web] Order created id 2070
+2026-12-08 10:31:04 INFO [db] GET /products 200 OK
+2026-12-08 10:09:51 ERROR [auth] Token expired for session 572398
+2026-12-08 10:19:55 CRITICAL [db] DB connection timeout on shard 3
+2026-12-08 10:36:39 INFO [auth] Cache hit
+2026-12-08 10:40:13 INFO [orders] Cache hit
+2026-12-08 10:11:35 INFO [auth] Payment captured
+2026-12-08 10:44:38 INFO [web] User session refreshed
+2026-12-08 10:45:18 ERROR [payments] Payment gateway timeout (attempt 2)
+2026-12-08 10:58:17 INFO [payments] User session refreshed
+2026-12-08 10:38:47 ERROR [auth] Token expired for session 666211
+2026-12-08 10:28:05 INFO [db] Backup started
+2026-12-08 10:38:16 INFO [auth] User session refreshed
+2026-12-08 10:36:02 INFO [payments] User session refreshed
+2026-12-08 10:11:37 INFO [web] POST /login 200 OK
+2026-12-08 10:30:22 INFO [web] GET /products 200 OK
+2026-12-08 10:21:26 INFO [smtp] GET /health 200 OK
+2026-12-08 10:29:05 INFO [orders] Order created id 2899
+2026-12-08 10:55:32 INFO [auth] Payment captured
+2026-12-08 10:26:03 INFO [payments] Payment captured
+2026-12-08 10:48:03 INFO [payments] User session refreshed
+2026-12-08 10:28:56 INFO [smtp] Cache hit
+2026-12-08 10:45:10 INFO [orders] POST /login 200 OK
+2026-12-08 10:14:53 INFO [auth] GET /products 200 OK
+2026-12-08 10:31:59 INFO [smtp] Order created id 5479
+2026-12-08 10:53:30 INFO [web] Order created id 3369
+2026-12-08 10:12:58 INFO [db] POST /login 200 OK
+2026-12-08 10:17:49 INFO [web] User session refreshed
+2026-12-08 10:52:00 WARNING [orders] Retry 3 for upstream
+2026-12-08 10:28:34 INFO [web] Order created id 9903
+2026-12-08 10:29:59 ERROR [db] Deadlock detected txn 8749
+2026-12-08 10:24:42 CRITICAL [db] DB connection timeout on shard 4
+2026-12-08 10:02:08 CRITICAL [db] DB connection timeout on shard 3
+2026-12-08 10:55:06 INFO [web] GET /health 200 OK
+2026-12-08 10:46:09 ERROR [db] DB connection timeout on shard 1
+2026-12-08 10:54:21 ERROR [smtp] SMTP relay failed 9864
+2026-12-08 10:14:47 INFO [auth] POST /login 200 OK
+2026-12-08 10:28:10 INFO [smtp] GET /health 200 OK
+2026-12-08 10:20:50 INFO [auth] Order created id 7141
+2026-12-08 10:09:15 INFO [db] GET /products 200 OK
+2026-12-08 10:11:05 ERROR [smtp] SMTP relay failed 4804
+2026-12-08 10:42:00 ERROR [db] Deadlock detected txn 5901
+2026-12-08 10:44:16 ERROR [smtp] SMTP relay failed 4886
+2026-12-08 10:44:18 CRITICAL [db] DB connection timeout on shard 4
+2026-12-08 10:17:00 ERROR [smtp] SMTP relay failed 6772
+2026-12-08 10:43:48 WARNING [smtp] Slow query took 797 ms
+2026-12-08 10:19:50 INFO [web] GET /products 200 OK
+2026-12-08 10:05:58 INFO [orders] GET /products 200 OK
+2026-12-08 10:12:08 ERROR [db] DB connection timeout on shard 3
+2026-12-08 10:29:04 WARNING [payments] GC pause 111 ms
+2026-12-08 10:23:05 INFO [web] POST /login 200 OK
+2026-12-08 10:29:23 WARNING [smtp] Deprecated header received
+2026-12-08 10:06:43 INFO [payments] Cache hit
+2026-12-08 10:41:04 WARNING [smtp] Slow query took 817 ms
+2026-12-08 10:08:02 INFO [auth] POST /login 200 OK
+2026-12-08 10:06:15 INFO [db] Backup started
+2026-12-08 10:42:47 ERROR [auth] Failed login for user 7866
+2026-12-08 10:44:23 INFO [payments] Backup started
+2026-12-08 10:06:43 INFO [orders] GET /health 200 OK
+2026-12-08 10:25:17 CRITICAL [db] DB connection timeout on shard 4
+2026-12-08 10:05:42 INFO [payments] GET /health 200 OK
+2026-12-08 10:50:21 CRITICAL [db] DB connection timeout on shard 2
+2026-12-08 10:04:53 INFO [db] Cache hit
+2026-12-08 10:21:49 WARNING [payments] Retry 1 for upstream
+2026-12-08 10:34:16 INFO [payments] GET /products 200 OK
+2026-12-08 10:00:22 INFO [payments] GET /products 200 OK
+2026-12-08 11:16:03 WARNING [payments] Disk usage at 72 percent
+2026-12-08 11:49:23 INFO [db] Cache hit
+2026-12-08 11:39:02 WARNING [smtp] Slow query took 774 ms
+2026-12-08 11:03:30 INFO [web] Payment captured
+2026-12-08 11:45:58 INFO [web] Backup started
+2026-12-08 11:38:09 INFO [auth] Backup started
+2026-12-08 11:24:38 INFO [db] Order created id 9282
+2026-12-08 11:06:50 INFO [smtp] Order created id 4522
+2026-12-08 11:28:56 INFO [payments] Order created id 8430
+2026-12-08 11:26:46 INFO [auth] User session refreshed
+2026-12-08 11:23:09 ERROR [payments] Payment gateway timeout (attempt 1)
+2026-12-08 11:35:03 ERROR [smtp] SMTP relay failed 7929
+2026-12-08 11:22:06 INFO [db] Payment captured
+2026-12-08 11:14:54 INFO [auth] POST /login 200 OK
+2026-12-08 11:48:17 INFO [db] GET /health 200 OK
+2026-12-08 11:38:59 WARNING [smtp] Deprecated header received
+2026-12-08 11:58:21 INFO [orders] Order created id 3347
+2026-12-08 11:04:09 INFO [smtp] POST /login 200 OK
+2026-12-08 11:47:33 INFO [payments] Backup started
+2026-12-08 11:10:23 WARNING [orders] Slow query took 895 ms
+2026-12-08 11:09:10 INFO [db] User session refreshed
+2026-12-08 11:28:42 INFO [web] Order created id 8242
+2026-12-08 11:17:13 INFO [db] POST /login 200 OK
+2026-12-08 11:18:43 INFO [smtp] User session refreshed
+2026-12-08 11:02:14 CRITICAL [db] DB connection timeout on shard 1
+2026-12-08 11:00:13 ERROR [db] Deadlock detected txn 9149
+2026-12-08 11:11:08 INFO [web] Backup started
+2026-12-08 11:04:25 INFO [smtp] Payment captured
+2026-12-08 11:58:04 INFO [orders] Order created id 7626
+2026-12-08 11:18:07 INFO [web] GET /products 200 OK
+2026-12-08 11:51:39 WARNING [web] Retry 1 for upstream
+2026-12-08 11:27:37 INFO [web] User session refreshed
+2026-12-08 11:47:21 INFO [payments] POST /login 200 OK
+2026-12-08 11:32:40 INFO [auth] Backup started
+2026-12-08 11:22:46 WARNING [smtp] Retry 1 for upstream
+2026-12-08 11:11:38 WARNING [payments] Disk usage at 75 percent
+2026-12-08 11:29:48 WARNING [db] GC pause 174 ms
+2026-12-08 11:20:55 INFO [smtp] POST /login 200 OK
+2026-12-08 11:30:28 INFO [smtp] GET /health 200 OK
+2026-12-08 11:22:32 INFO [auth] GET /health 200 OK
+2026-12-08 11:03:23 INFO [orders] Order created id 2479
+2026-12-08 11:29:37 ERROR [payments] Payment gateway timeout (attempt 3)
+2026-12-08 11:03:28 WARNING [auth] Retry 3 for upstream
+2026-12-08 11:02:15 INFO [smtp] GET /products 200 OK
+2026-12-08 11:23:23 INFO [orders] GET /health 200 OK
+2026-12-08 11:50:40 INFO [smtp] POST /login 200 OK
+2026-12-08 11:35:43 INFO [web] Backup started
+2026-12-08 11:05:37 INFO [smtp] User session refreshed
+2026-12-08 11:41:44 INFO [smtp] User session refreshed
+2026-12-08 11:35:24 WARNING [smtp] GC pause 199 ms
+2026-12-08 11:05:41 INFO [smtp] GET /health 200 OK
+2026-12-08 11:23:19 ERROR [db] DB connection timeout on shard 4
+2026-12-08 11:32:49 WARNING [db] GC pause 96 ms
+2026-12-08 11:08:38 INFO [web] GET /products 200 OK
+2026-12-08 11:46:28 INFO [auth] Payment captured
+2026-12-08 11:39:18 WARNING [smtp] Disk usage at 77 percent
+2026-12-08 11:57:53 INFO [payments] Payment captured
+2026-12-08 11:49:18 INFO [web] GET /products 200 OK
+2026-12-08 11:52:12 INFO [db] GET /health 200 OK
+2026-12-08 11:41:30 INFO [orders] POST /login 200 OK
+2026-12-08 11:18:05 INFO [payments] GET /products 200 OK
+2026-12-08 11:53:27 ERROR [orders] Order sync failed for order 16980
+2026-12-08 11:15:24 INFO [auth] Backup started
+2026-12-08 11:59:06 INFO [smtp] GET /products 200 OK
+2026-12-08 11:02:18 WARNING [web] GC pause 124 ms
+2026-12-08 11:00:57 INFO [auth] GET /products 200 OK
+2026-12-08 11:35:46 INFO [db] User session refreshed
+2026-12-08 11:15:19 INFO [auth] Payment captured
+2026-12-08 11:04:07 INFO [web] Cache hit
+2026-12-08 11:45:09 INFO [orders] Cache hit
+2026-12-08 11:36:26 INFO [payments] Backup started
+2026-12-08 11:04:33 INFO [db] GET /health 200 OK
+2026-12-08 11:24:55 INFO [web] Backup started
+2026-12-08 11:16:47 INFO [auth] Backup started
+2026-12-08 11:15:46 INFO [smtp] GET /products 200 OK
+2026-12-08 11:02:22 INFO [db] Payment captured
+2026-12-08 11:44:30 INFO [smtp] POST /login 200 OK
+2026-12-08 11:45:49 INFO [web] GET /health 200 OK
+2026-12-08 11:50:12 INFO [auth] Order created id 6080
+2026-12-08 11:52:34 INFO [web] User session refreshed
